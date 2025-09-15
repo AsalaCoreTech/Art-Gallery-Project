@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تواصل معنا — معرض أصالة المحبوبي</title>
+
+   
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/toastr.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+ 
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">معرض الفن التشكيلي</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link " href="index.html">الرئيسية</a></li>
+           <li class="nav-item"><a class="nav-link " href="watercolor.html">الألوان المائية</a></li>
+          <li class="nav-item"><a class="nav-link " href="charcoal.html">الرسم بالفحم</a></li>
+          <li class="nav-item"><a class="nav-link" href="stringart.html">فن الخيوط</a></li>
+          <li class="nav-item"><a class="nav-link " href="stippling.html">الرسم بالتنقيط</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">تواصل معنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">تسجيل الدخول</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+   
+  <header class="hero">
+    <div class="container">
+      <h1><i class="fa-regular fa-paper-plane me-2"></i>تواصل معنا</h1>
+      <p class="lead">رسالتك مرحّب بها… وسأرد عليك سريعًا.</p>
+    </div>
+  </header>
+
+   
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+         
+        <div class="col-lg-5">
+          <div class="card shadow-sm h-100">
+            <div class="card-body p-4">
+              <h2 class="section-title mb-3">معلومات التواصل</h2>
+
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <div class="fw-bold">البريد</div>
+                  
+                  <a href="mailto:eng.asalah.naw.tec@gmail.com" class="text-decoration-none">
+                    eng.asalah.naw.tec@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <div class="fw-bold">الهاتف</div>
+                  
+                  <a href="tel:+967773790188" class="text-decoration-none">+967773790188</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                  <div class="fw-bold">واتساب</div>
+                   
+                  <a href="https://wa.me/+967773790188" target="_blank" rel="noopener">
+                              link 
+                  </a>
+                </div>
+              </div>
+
+              <hr class="my-4">
+
+              <div class="d-flex gap-3">
+               
+                <a class="social-circle" href="#" target="_blank" rel="noopener" title="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a class="social-circle" href="#" target="_blank" rel="noopener" title="X">
+                <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a class="social-circle" href="#" target="_blank" rel="noopener" title="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a class="social-circle" href="mailto:eng.asalah.naw.tec@gmail.com" title="Email">
+                  <i class="fa-solid fa-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-lg-7">
+          <div class="card shadow-sm h-100">
+            <div class="card-body p-4">
+              <h2 class="section-title text-center mb-4">ارسل رسالة</h2>
+
+              <form id="contactForm" class="needs-validation" >
+                <div class="mb-3">
+                  <label class="form-label">الاسم الكامل</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fa-regular fa-user"></i></span>
+                    <input type="text" class="form-control" name="name"  minlength="2" required>
+                    <div class="invalid-feedback">فضلاً اكتب اسمًا صالحًا (حرفان على الأقل).</div>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">البريد الإلكتروني</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fa-regular fa-envelope"></i></span>
+                    <input type="email" class="form-control" name="email" required>
+                    <div class="invalid-feedback">البريد غير صالح. مثل: name@example.com</div>
+                  </div>
+                </div>
+ 
+                <div class="mb-3">
+                  <label class="form-label">الموضوع</label>
+                  <input type="text" class="form-control" name="subject" required>
+                  <div class="invalid-feedback">اكتب موضوع الرسالة.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">نص الرسالة</label>
+                  <textarea class="form-control" name="message" rows="5" required minlength="10"></textarea>
+                  <div class="invalid-feedback">الرسالة قصيرة جدًا (10 أحرف على الأقل).</div>
+                </div>
+
+                <button type="submit" class="btn btn-accent w-100">
+                  <i class="fa-regular fa-paper-plane"></i> إرسال
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>  
+    </div>
+  </section>
+
+  
+  <footer class="py-3 text-center">
+    <p>© 2025 جميع الحقوق محفوظة — أصالة المحبوبي</p>
+  </footer>
+
+   
+  <div class="modal fade" id="confirmSendModal" tabindex="-1" aria-labelledby="confirmSendLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content" style="text-align:right;">
+        <div class="modal-header">
+          <h5 class="modal-title" id="confirmSendLabel">تأكيد الإرسال</h5>
+          <button type="button" class="btn-close ms-0" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body">
+          هل تريد إرسال الرسالة الآن؟
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إلغاء</button>
+          <button type="button" class="btn btn-accent" id="confirmSendBtn">إرسال</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+   
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/toastr.min.js"></script>
+</body>
+</html>

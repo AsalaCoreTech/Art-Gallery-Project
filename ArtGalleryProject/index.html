@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض  الفن التشكيلي</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/toastr.min.css" rel="stylesheet">
+    <link href="vendor/fontawesome/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+</head>           
+<body> 
+      
+<nav class="navbar navbar-expand-lg">
+  <div class="container d-flex justify-content-between align-items-center">
+    <a class="navbar-brand fw-bold" href="index.html"> معرض الفن التشكيلي </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link active" href="index.html">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="watercolor.html">الألوان المائية</a></li>
+        <li class="nav-item"><a class="nav-link" href="charcoal.html">الرسم بالفحم</a></li>
+        <li class="nav-item"><a class="nav-link" href="stringart.html">فن الخيوط</a></li>
+        <li class="nav-item"><a class="nav-link" href="stippling.html">الرسم بالتنقيط</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">تسجيل الدخول</a></li>
+         
+    <li class="nav-item ms-3">
+  <button class="btn btn-sm toggle-dark" onclick="toggleDarkMode()">
+    <i class="fa-solid fa-moon"></i> الوضع الليلي
+  </button>
+</li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  
+  <section class="hero">
+    <div class="container">
+      <h1>مرحبًا بكم في المعرض الفني</h1>
+      <p class="lead">للفنانة أصالة المحبوبي، هذا المعرض يعرض أجمل لوحاتي في عدة مدارس فنية: الفحم، الألوان المائية، التنقيط، والخيوط.</p>
+      <a href="contact.html" class="btn btn-accent">تواصل معي</a>
+    </div>
+  </section>
+
+  
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="section-title">عن المعرض</h2>
+      <p>فني هو نافذة إلى عالمي الداخلي. أحب أن أشارك الناس مشاعري وأفكاري من خلال الرسم والتجارب بوسائط متعددة.</p>
+    </div>
+  </section>
+
+   
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">أقسام الرسم</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card preview-card">
+            <img src="images/charcoal/1.jpg" class="card-img-top" alt="رسم بالفحم">
+            <div class="card-body text-center">
+              <h5 class="card-title">الرسم بالفحم</h5>
+              <a href="charcoal.html" class="btn btn-sm btn-accent">عرض المزيد</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card preview-card">
+            <img src="images/watercolor/1.jpg" class="card-img-top" alt="ألوان مائية">
+            <div class="card-body text-center">
+              <h5 class="card-title">الألوان المائية</h5>
+              <a href="watercolor.html" class="btn btn-sm btn-accent">عرض المزيد</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card preview-card">
+            <img src="images/stippling/1.jpg" class="card-img-top" alt="تنقيط">
+            <div class="card-body text-center">
+              <h5 class="card-title">الرسم بالتنقيط</h5>
+              <a href="stippling.html" class="btn btn-sm btn-accent">عرض المزيد</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card preview-card">
+            <img src="images/stringart/1.jpg" class="card-img-top" alt="فن الخيوط">
+            <div class="card-body text-center">
+              <h5 class="card-title">فن الخيوط</h5>
+              <a href="stringart.html" class="btn btn-sm btn-accent">عرض المزيد</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="py-3 text-center">
+    <p>© 2025 جميع الحقوق محفوظة — أصالة المحبوبي</p>
+  </footer>
+
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.bundle.js"></script> 
+<script src="js/toastr.min.js"></script>
+<script src="js/main.js"></script> 
+
+  
+</body>
+</html>
